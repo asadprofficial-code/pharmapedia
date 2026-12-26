@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packages and Pricing | Just Smile</title>
+  <meta name="description" content="Choose a surprise call package from Just Smile. Every call is personalised and the recording is delivered to you.">
+  <meta name="theme-color" content="#FFF9F3">
+  <meta property="og:title" content="Packages and Pricing | Just Smile">
+  <meta property="og:description" content="Choose a surprise call package from Just Smile. Every call is personalised and the recording is delivered to you.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/yeseva-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<site-header></site-header>
+<noscript><p style="padding:16px 20px">Please switch on JavaScript to order. Pages:
+  <a href="index.html">Home</a>, <a href="how-it-works.html">How It Works</a>, <a href="packages.html">Packages</a>, <a href="order.html">Order a Call</a>, <a href="faq.html">FAQ</a>, <a href="contact.html">Contact</a>.</p></noscript>
+
+<main id="main" tabindex="-1">
+<section class="banner pink">
+    <div class="wrap">
+      <h1>Choose the call that fits your love</h1>
+      <p class="lead">Every package is a real, personal surprise call with your own message, and a recording for you to keep.</p>
+      <img class="banner-art" src="assets/images/birthday-cutout.svg" width="480" height="440" alt="">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <!-- Cards are created from the "packages" list in js/config.js -->
+      <div class="packages" id="package-list"></div>
+      <div class="split">
+        <div class="panel peach reveal">
+          <h2>With every call</h2>
+          <ul class="ticks">
+        <li><span data-icon="check"></span>A message written around your own words</li>
+        <li><span data-icon="check"></span>Your choice of date and time</li>
+        <li><span data-icon="check"></span>The call recording delivered to you afterwards</li>
+      </ul>
+        </div>
+        <div class="panel gold reveal">
+          <h2>Paying is simple</h2>
+          <p>We accept bank transfer only. Our account details are on the order page. Once you have paid, send us your receipt on WhatsApp.</p>
+          <p>Not sure which package to pick? <a data-whatsapp="Hello Just Smile! Could you help me choose a surprise call package?" href="contact.html">Ask us on WhatsApp</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<site-footer></site-footer>
+</body>
+</html>

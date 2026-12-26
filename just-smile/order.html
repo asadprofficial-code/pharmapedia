@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order a Call | Just Smile</title>
+  <meta name="description" content="Book a personalised surprise phone call. Share their details, choose a date and time, and write your message.">
+  <meta name="theme-color" content="#FFF9F3">
+  <meta property="og:title" content="Order a Call | Just Smile">
+  <meta property="og:description" content="Book a personalised surprise phone call. Share their details, choose a date and time, and write your message.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/yeseva-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/order.js" defer></script>
+</head>
+<body>
+<site-header></site-header>
+<noscript><p style="padding:16px 20px">Please switch on JavaScript to order. Pages:
+  <a href="index.html">Home</a>, <a href="how-it-works.html">How It Works</a>, <a href="packages.html">Packages</a>, <a href="order.html">Order a Call</a>, <a href="faq.html">FAQ</a>, <a href="contact.html">Contact</a>.</p></noscript>
+
+<main id="main" tabindex="-1">
+<section class="banner pink">
+    <div class="wrap">
+      <h1>Let's plan their surprise</h1>
+      <p class="lead">Tell us about you, your special person and the words you want them to hear. It only takes a few minutes.</p>
+      <img class="banner-art" src="assets/images/surprise-cutout.svg" width="480" height="440" alt="">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap order-grid">
+      <form class="form" id="order-form" novalidate>
+        <fieldset class="group">
+          <legend>About you</legend>
+          <div class="fields">
+            <div class="field">
+              <label for="customerName">Your name</label>
+              <input id="customerName" name="customerName" aria-describedby="customerName-error" required type="text" autocomplete="name" maxlength="80">
+              <span class="error" id="customerName-error"></span>
+            </div>
+            <div class="field">
+              <label for="customerWhatsapp">Your WhatsApp number</label>
+              <span class="hint" id="customerWhatsapp-hint">Include your country code. We send the recording here.</span>
+              <input id="customerWhatsapp" name="customerWhatsapp" aria-describedby="customerWhatsapp-hint customerWhatsapp-error" required type="tel" inputmode="tel" autocomplete="tel" maxlength="24">
+              <span class="error" id="customerWhatsapp-error"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>About your loved one</legend>
+          <div class="fields">
+            <div class="field">
+              <label for="recipientName">Loved one's name</label>
+              <span class="hint" id="recipientName-hint">The name we should use on the call.</span>
+              <input id="recipientName" name="recipientName" aria-describedby="recipientName-hint recipientName-error" required type="text" autocomplete="off" maxlength="80">
+              <span class="error" id="recipientName-error"></span>
+            </div>
+            <div class="field">
+              <label for="recipientPhone">Loved one's phone number</label>
+              <span class="hint" id="recipientPhone-hint">Include their country code.</span>
+              <input id="recipientPhone" name="recipientPhone" aria-describedby="recipientPhone-hint recipientPhone-error" required type="tel" inputmode="tel" autocomplete="off" maxlength="24">
+              <span class="error" id="recipientPhone-error"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>About the call</legend>
+          <div class="fields">
+            <div class="field">
+              <label for="callDate">Preferred call date</label>
+              <input id="callDate" name="callDate" aria-describedby="callDate-error" required type="date">
+              <span class="error" id="callDate-error"></span>
+            </div>
+            <div class="field">
+              <label for="callTime">Preferred call time</label>
+              <span class="hint" id="callTime-hint">Use the time where your loved one lives.</span>
+              <input id="callTime" name="callTime" aria-describedby="callTime-hint callTime-error" required type="time">
+              <span class="error" id="callTime-error"></span>
+            </div>
+            <div class="field wide">
+              <label for="occasion">Occasion</label>
+              <select id="occasion" name="occasion" aria-describedby="occasion-error" required><option value="">Choose an occasion</option><option>Birthday</option><option>Appreciation</option><option>Special Surprise</option><option>Other</option></select>
+              <span class="error" id="occasion-error"></span>
+            </div>
+            <div class="field wide" id="other-field" hidden>
+              <label for="occasionOther">What is the occasion? (optional)</label>
+              <input id="occasionOther" name="occasionOther" type="text" maxlength="80" autocomplete="off">
+            </div>
+            <div class="field wide">
+              <label for="message">Your personalised message</label>
+              <span class="hint" id="message-hint">Write it the way you would say it. Include names, memories and anything that makes them laugh.</span>
+              <textarea id="message" name="message" aria-describedby="message-hint message-error" required rows="7" maxlength="1200" placeholder="For example: Please tell my sister how proud I am of her, and remind her of our beach trip."></textarea>
+              <span class="error" id="message-error"></span>
+            </div>
+            <span class="hint wide" id="message-count"></span>
+          </div>
+        </fieldset>
+
+        <fieldset class="group" aria-describedby="package-error">
+          <legend>Choose your package</legend>
+          <!-- Choices are created from the "packages" list in js/config.js -->
+          <div class="choices" id="package-choices"></div>
+          <span class="error" id="package-error"></span>
+        </fieldset>
+
+        <section class="group" aria-labelledby="pay-title">
+          <div class="bank">
+            <h2 id="pay-title" style="font-size:clamp(26px,2.6vw,34px)">Pay by bank transfer</h2>
+            <dl>
+              <div><dt>Bank name</dt><dd><span data-detail="bankName"></span></dd></div>
+              <div><dt>Account title</dt><dd><span data-detail="accountTitle"></span></dd><button class="copy" type="button" data-copy="accountTitle" aria-label="Copy account title"><span data-icon="copy"></span>Copy</button></div>
+              <div><dt>Account number</dt><dd><span data-detail="accountNumber"></span></dd><button class="copy" type="button" data-copy="accountNumber" aria-label="Copy account number"><span data-icon="copy"></span>Copy</button></div>
+              <div data-hide-if-empty="iban"><dt>IBAN</dt><dd><span data-detail="iban"></span></dd><button class="copy" type="button" data-copy="iban" aria-label="Copy IBAN"><span data-icon="copy"></span>Copy</button></div>
+            </dl>
+            <ol class="pay-steps">
+              <li>Submit your order using the button below.</li>
+              <li>Transfer the price of your package to the account above.</li>
+              <li>Send a photo or screenshot of your receipt to us on WhatsApp, with your name.</li>
+              <li>We check your payment and confirm your call.</li>
+            </ol>
+            <p>Bank transfer is our only payment method. Please never send us card details.</p>
+          </div>
+        </section>
+
+        <div class="submit">
+          <button class="btn btn-gold" id="submit-order" type="submit">Submit Order</button>
+          <p class="error" id="form-note" role="alert"></p>
+        </div>
+        <div class="result" id="order-result" role="status" tabindex="-1" hidden></div>
+      </form>
+
+      <aside class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Your surprise</h2>
+        <dl>
+          <div><dt>For</dt><dd data-sum="name"></dd></div>
+          <div><dt>When</dt><dd data-sum="when"></dd></div>
+          <div><dt>Occasion</dt><dd data-sum="occasion"></dd></div>
+          <div><dt>Package</dt><dd data-sum="package"></dd></div>
+          <div><dt>Price</dt><dd><span data-sum="price"></span></dd></div>
+        </dl>
+        <p class="recording"><span data-icon="audio-lines"></span><span>We send you the call recording after the call.</span></p>
+        <p>Need help? <a data-whatsapp="Hello Just Smile! I need some help with my order form." href="contact.html">Chat with us</a></p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<site-footer></site-footer>
+</body>
+</html>

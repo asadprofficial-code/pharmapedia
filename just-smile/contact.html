@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Just Smile</title>
+  <meta name="description" content="Say hello to Just Smile. Message us on WhatsApp for help with your surprise call, payment or recording.">
+  <meta name="theme-color" content="#FFF9F3">
+  <meta property="og:title" content="Contact | Just Smile">
+  <meta property="og:description" content="Say hello to Just Smile. Message us on WhatsApp for help with your surprise call, payment or recording.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/yeseva-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<site-header></site-header>
+<noscript><p style="padding:16px 20px">Please switch on JavaScript to order. Pages:
+  <a href="index.html">Home</a>, <a href="how-it-works.html">How It Works</a>, <a href="packages.html">Packages</a>, <a href="order.html">Order a Call</a>, <a href="faq.html">FAQ</a>, <a href="contact.html">Contact</a>.</p></noscript>
+
+<main id="main" tabindex="-1">
+<section class="banner">
+    <div class="wrap">
+      <h1>We would love to hear from you</h1>
+      <p class="lead">Have a question, an idea or a very special person in mind? Say hello and we will help you plan something lovely.</p>
+      <img class="banner-art" src="assets/images/just-because-cutout.svg" width="480" height="440" alt="">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="photo reveal"><img src="assets/images/grandmother-smiling.svg" width="640" height="560" alt="A grandmother with silver hair smiling on the phone"></div>
+      <div class="step-copy">
+        <h2>Talk to us</h2>
+        <p class="lead">WhatsApp is the easiest way to reach us.</p>
+        <a class="btn btn-gold" data-whatsapp href="#main"><span data-icon="whatsapp"></span>Message us on WhatsApp</a>
+        <!-- These details come from js/config.js -->
+        <dl class="contact-list" style="width:100%">
+          <div><span class="icon-dot" data-icon="whatsapp"></span><dt>WhatsApp</dt><dd data-detail="whatsapp"></dd></div>
+          <div><span class="icon-dot" data-icon="mail"></span><dt>Email</dt><dd data-detail="email"></dd></div>
+          <div><span class="icon-dot" data-icon="clock"></span><dt>Reply hours</dt><dd data-detail="supportHours"></dd></div>
+          <div><span class="icon-dot" data-icon="heart"></span><dt>Instagram</dt><dd data-detail="instagram"></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:var(--space)">
+    <div class="head reveal"><h2>How we can help</h2><p class="lead">Include these details in your message so we can answer you faster.</p></div>
+    <div class="help">
+      <div class="panel pink reveal"><h3>Before you order</h3><p>Tell us the occasion and who the call is for. We will help you choose a package and shape your message.</p></div>
+      <div class="panel gold reveal" style="--i:1"><h3>About a payment</h3><p>Send your name and a photo or screenshot of your bank transfer receipt.</p></div>
+      <div class="panel peach reveal" style="--i:2"><h3>About your call or recording</h3><p>Send your name, your loved one's name and the date you chose for the call.</p></div>
+    </div>
+  </section>
+</main>
+
+<site-footer></site-footer>
+</body>
+</html>
