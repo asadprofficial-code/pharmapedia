@@ -111,6 +111,13 @@
   if (list) {
     (cfg.packages || []).forEach(p => {
       const card = el('article', 'package' + (p.featured ? ' featured' : ''));
+      if (text(p.photo)) {
+        const photo = el('img');
+        photo.src = p.photo;
+        photo.alt = text(p.photoText);
+        photo.loading = 'lazy';
+        card.append(photo);
+      }
       const price = el('p', 'package-price');
       const duration = el('p', 'package-time');
       const priceText = el('span');

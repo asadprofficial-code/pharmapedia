@@ -27,7 +27,7 @@ Anything still empty shows on the website as a dashed label, such as "Add price"
 - **Menu, footer, WhatsApp button:** `js/components.js`
 - **Colours, fonts, spacing:** the top of `css/styles.css`
 - **Page text:** the matching `.html` file
-- **Pictures:** `assets/images`. To use a photo, add it to that folder and change the picture's `src` and `alt` in the page.
+- **Pictures:** `assets/images`. To change one, add your photo to that folder, then update the picture's `src`, `srcset` and `alt` in the page. Package photos are set in `js/config.js`. Sources are listed in `PHOTO-CREDITS.md`.
 
 ## Before going live
 

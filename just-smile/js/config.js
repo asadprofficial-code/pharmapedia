@@ -39,10 +39,14 @@ window.JUST_SMILE = {
      Write the price with its currency, exactly as it should appear.
      Copy a whole { ... } block to add a package; delete one to remove it.
      Set featured: true on the package you want to highlight.
+     photo is the picture on the card; photoText describes it for
+     people who cannot see it.
      Keep each id short, unique and without spaces. */
   packages: [
     {
       id: "little-smile",
+      photo: "assets/images/package-little-640.webp",
+      photoText: "A couple laughing together",
       name: "Little Smile",
       duration: "",
       price: "",
@@ -51,6 +55,8 @@ window.JUST_SMILE = {
     },
     {
       id: "big-smile",
+      photo: "assets/images/package-big-640.webp",
+      photoText: "A mother and daughter hugging outdoors",
       name: "Big Smile",
       duration: "",
       price: "",
@@ -59,6 +65,8 @@ window.JUST_SMILE = {
     },
     {
       id: "destiny-smile",
+      photo: "assets/images/package-destiny-640.webp",
+      photoText: "A couple in celebration clothes laughing together",
       name: "Destiny Smile",
       duration: "",
       price: "",
